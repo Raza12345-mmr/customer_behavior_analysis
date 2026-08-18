@@ -26,6 +26,8 @@ Built interactive dashboards featuring:
 Revenue & sales volume breakdown across product categories and age brackets.
 Subscription status distribution via dynamic donut charts.
 Multi-dimensional filtering using custom button and list slicers (Gender, Shipping Type, Category).
+
+
 📊 Key Business Insights
 Loyalty & Repeat Buyers: High repeat purchase rates present an untapped conversion opportunity, as a majority of frequent buyers remain unsubscribed.
 Demographic Drivers: Young adult and middle-aged demographics account for the largest revenue share.
